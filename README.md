@@ -1,14 +1,11 @@
-# 🖐 Hand Gesture Recognition
+[Python projects](https://github.com/satyamkumar68/satyamkumar68/blob/main/LEARNING.md) &nbsp; / &nbsp; Computer vision
 
-Real-time hand gesture recognition system using **Python**, **OpenCV**, and **MediaPipe**. Detects hand landmarks from a live webcam feed, classifies gestures using geometric rules, and maps them to media control actions.
+# Hand Gesture Recognition
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
-![OpenCV](https://img.shields.io/badge/OpenCV-4.8+-green?logo=opencv)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10+-orange)
+[Run the camera demo](main.py) with actions disabled by default. Follow how [hand detection](hand_detector.py) feeds the [gesture classifier](gesture_classifier.py). Press **Q** or **Esc** to exit.
 
----
 
-## ✨ Features
+## Features
 
 | Gesture       | Action         | Description                        |
 |:--------------|:---------------|:-----------------------------------|
@@ -29,7 +26,7 @@ Real-time hand gesture recognition system using **Python**, **OpenCV**, and **Me
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Hand Gesture Recognition/
@@ -43,7 +40,7 @@ Hand Gesture Recognition/
 
 ---
 
-## 🚀 Setup
+## Setup
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -53,7 +50,7 @@ Hand Gesture Recognition/
 
 ```bash
 # 1. Navigate to the project directory
-cd "Hand Gesture Recognition"
+cd Syntecxhub_Hand-Gesture-Recognition
 
 # 2. (Optional) Create a virtual environment
 python -m venv venv
@@ -68,7 +65,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🎮 Usage
+## Usage
 
 ### Basic Mode (console output only)
 ```bash
@@ -99,7 +96,7 @@ python main.py --help
 
 ---
 
-## 🔧 How It Works
+## How It Works
 
 ### 1. Hand Detection (`hand_detector.py`)
 Wraps MediaPipe's Hands solution to detect up to 2 hands per frame. Returns normalised and pixel-space landmarks, handedness ("Left" / "Right"), and a padded bounding box.
@@ -123,7 +120,7 @@ The classic **capture → detect → classify → act → display** pipeline:
 
 ---
 
-## ➕ Adding a New Gesture
+## Adding a New Gesture
 
 1. **Define the geometry** in `gesture_classifier.py`:
    ```python
@@ -152,7 +149,7 @@ The classic **capture → detect → classify → act → display** pipeline:
 
 ---
 
-## 🛠 Troubleshooting
+## Troubleshooting
 
 | Issue | Solution |
 |:------|:---------|
@@ -164,6 +161,7 @@ The classic **capture → detect → classify → act → display** pipeline:
 
 ---
 
-## 📜 License
+## License
 
 This project is provided for educational purposes. Feel free to modify and distribute.
+
